@@ -1,4 +1,6 @@
 Welcome to the SmartExpense wiki!
+<html>
+<body>
 
 Team 4:
 
